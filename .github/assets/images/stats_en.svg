@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Maxime PREMONT's GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 108, Total Commits  : 11365, Total PRs: 1716, Total Issues: 1853, Contributed to (last year): 10</desc>
+        <desc id="descId">Total Stars Earned: 108, Total Commits  : 11376, Total PRs: 1716, Total Issues: 1853, Contributed to (last year): 10</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 51.498845503941716;
+        stroke-dashoffset: 51.49872487646545;
       }
     }
   
